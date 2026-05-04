@@ -1,0 +1,1 @@
+Compilación: OK\n\nProyecto compilado correctamente con javac --release 21.\n

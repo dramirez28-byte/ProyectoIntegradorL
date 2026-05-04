@@ -1,0 +1,17 @@
+JEDANIX - FASE 3
+
+Alcance principal:
+- Reportes funcionales del Director
+- Seguimiento general del sistema
+- Trazabilidad general de prácticas
+- Historial de actividades y evidencias del estudiante
+- Historial de seguimientos y evaluaciones del docente
+- Historial de validaciones institucionales
+- Navegación conectada a estos módulos desde el menú lateral
+
+Esta fase mantiene todo lo de Fase 1 y Fase 2.
+Pendiente para fases siguientes:
+- convenios
+- reportes exportables
+- cierre completo con más reglas
+- base de datos y conexión JDBC

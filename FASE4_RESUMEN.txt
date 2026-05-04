@@ -1,0 +1,22 @@
+JEDANIX - FASE 4
+
+Alcance principal:
+- Gestión de convenios
+- Reglas de negocio más estrictas
+- Validaciones más fuertes por módulo
+- Cierre de práctica con condiciones adicionales:
+  * horas requeridas
+  * seguimiento docente
+  * validación institucional
+- Validación de evidencias asociadas a actividades
+- Validación de seguimiento solo para prácticas aprobadas
+- Validación institucional solo para prácticas aprobadas
+- Validación de correos y duplicados en formularios académicos
+
+Esta fase deja el sistema listo para pasar a la base de datos.
+Siguiente fase:
+- modelo físico
+- script SQL
+- JDBC
+- DAO
+- persistencia real

@@ -1,0 +1,29 @@
+Compilación: ERROR
+
+
+/mnt/data/jedanix_entrega1_work/src/com/jedanix/util/UIHelper.java:157: error: cannot find symbol
+                    case "Usuarios" -> new FrmGestionEstudiantes().setVisible(true);
+                                           ^
+  symbol:   class FrmGestionEstudiantes
+  location: class UIHelper
+/mnt/data/jedanix_entrega1_work/src/com/jedanix/util/UIHelper.java:158: error: cannot find symbol
+                    case "Instituciones" -> new FrmGestionInstituciones("DIRECTOR").setVisible(true);
+                                                ^
+  symbol:   class FrmGestionInstituciones
+  location: class UIHelper
+/mnt/data/jedanix_entrega1_work/src/com/jedanix/util/UIHelper.java:165: error: cannot find symbol
+                    case "Prácticas" -> new FrmGestionPeriodos().setVisible(true);
+                                            ^
+  symbol:   class FrmGestionPeriodos
+  location: class UIHelper
+/mnt/data/jedanix_entrega1_work/src/com/jedanix/util/UIHelper.java:167: error: cannot find symbol
+                    case "Usuarios" -> new FrmGestionDocentes().setVisible(true);
+                                           ^
+  symbol:   class FrmGestionDocentes
+  location: class UIHelper
+/mnt/data/jedanix_entrega1_work/src/com/jedanix/util/UIHelper.java:168: error: cannot find symbol
+                    case "Instituciones" -> new FrmGestionInstituciones("COORDINADOR").setVisible(true);
+                                                ^
+  symbol:   class FrmGestionInstituciones
+  location: class UIHelper
+5 errors

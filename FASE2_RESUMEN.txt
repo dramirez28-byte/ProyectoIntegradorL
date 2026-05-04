@@ -1,0 +1,26 @@
+JEDANIX - FASE 2
+
+Alcance principal:
+- CRUD más completos para gestión académica:
+  * estudiantes
+  * docentes asesores
+  * instituciones receptoras
+  * periodos académicos
+- Operaciones agregadas:
+  * registrar
+  * actualizar
+  * eliminar
+  * buscar
+  * seleccionar desde tabla
+- Flujo académico fortalecido:
+  * cierre/finalización de práctica con regla de horas
+  * navegación más robusta desde sidebar
+  * todos los botones visibles del bloque académico responden
+
+Esta fase conserva todo lo desarrollado en Fase 1 y lo amplía.
+Pendiente para fases siguientes:
+- reportes funcionales
+- trazabilidad completa
+- convenios
+- historial global por rol
+- base de datos y conexión JDBC

@@ -1,0 +1,26 @@
+JEDANIX - FASE 1
+
+Esta entrega deja completa la parte funcional y visual base del proyecto:
+- Login funcional por roles
+- Navegación por sidebar y topbar
+- Botones principales funcionales
+- Validaciones básicas en formularios
+- Respeto del rol correspondiente por módulo
+- Módulo Director con dashboard y aprobación/rechazo
+- Módulo Coordinador con:
+  * asignaciones
+  * gestión de estudiantes
+  * gestión de docentes
+  * gestión de instituciones
+  * gestión de periodos
+- Módulo Estudiante con registro de actividad y carga de evidencia
+- Módulo Docente con seguimiento, visita, evaluación y retroalimentación
+- Módulo Institución con validación institucional
+
+Pendiente para fases siguientes:
+- edición/eliminación en CRUD
+- reportes reales
+- trazabilidad completa
+- convenios
+- cierre de práctica
+- base de datos y conexión JDBC

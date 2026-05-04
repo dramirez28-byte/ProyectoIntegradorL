@@ -1,0 +1,21 @@
+JEDANIX - ENTREGA FINAL AGRUPADA (FASES 1 A 4)
+
+Esta entrega unifica en un solo proyecto funcional:
+- Fase 1: base funcional y visual por roles
+- Fase 2: CRUD académicos más completos
+- Fase 3: reportes, trazabilidad e historiales
+- Fase 4: convenios y reglas de negocio más estrictas
+
+Ajustes adicionales aplicados:
+- Login con tamaño optimizado
+- Login con barra de desplazamiento vertical
+- Mejor compatibilidad con pantallas más pequeñas
+- Proyecto compilado y verificado con Java 21
+
+Recomendación:
+Abrir con Apache NetBeans 21 usando File > Open Project
+
+Ajuste adicional solicitado:
+- Ventanas internas ajustadas a 1366x768
+- Scroll horizontal y vertical en módulos para pantallas pequeñas
+- Login y módulos con mejor visualización en computador
